@@ -122,10 +122,10 @@ After that, we can run the module's commands by typing a keyword followed by `()
 info()
 ```
 
-Sometimes, a module requires some arguments. You add them inside the parentheses `()`. For example:
+Sometimes, a module requires some arguments. You add them inside the parentheses `()` (no spaces). For example:
 
 ```python
-command("hello", "args", 1, 123456789, ...)
+command("hello","args",1,123456789, ...)
 ```
 
 A argument can be a `string` or `num`.
