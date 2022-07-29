@@ -49,6 +49,6 @@ printvar("var")
 
 Changes a variable's value
 
-```
+```python
 changevar("var","value")
 ```
