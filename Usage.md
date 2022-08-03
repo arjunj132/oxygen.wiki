@@ -78,6 +78,20 @@ To print a `num` you just type the number:
 
 ---
 
+
+
+### Pass nothing
+
+To do nothing, just type:
+
+```
+nothing
+```
+
+---
+
+
+
 ### Functions
 
 Functions pieces of code that are under a certain name. You can call the name and the code runs. Functions are use for making things more simple. You run a function like this:
