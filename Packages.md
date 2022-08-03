@@ -55,11 +55,11 @@ changevar("var","value")
 
 # `gui`
 
-Starts a GUI based on Tcl/Tk. Supports most features in [`tkinter`](https://docs.python.org/3/library/tkinter.html)
+Starts a GUI based on Tcl/Tk. Supports most features in [`tkinter`](https://docs.python.org/3/library/tkinter.html) (no spaces - use `\u0020`)
 
 Example:
 
-```
+```python
 import "gui"
 
 gui(label='text="hello"',geometry='300x300',title="TestApp")
