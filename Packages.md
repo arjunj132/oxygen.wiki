@@ -68,3 +68,32 @@ gui(label='text="hello"',geometry='300x300',title="TestApp")
 Results in:
 
 ![Screenshot 2022-08-03 2 48 25 PM](https://user-images.githubusercontent.com/68869672/182686217-867a5308-fe4a-424b-9663-fdf6be97002b.png)
+
+
+# `web`
+
+Gives tools to create a web server.
+
+## `server_start`
+
+A method to start a web server. Requires a port number.
+
+```python
+start_server(8000)
+```
+
+## `server_quit`
+
+A method to stop a web server started by using `server_start`. Requires a port number.
+
+```python
+start_quit(8000)
+```
+
+## `loadfile`
+
+A method to add a file to the server by showing a popup. Requires a port number.
+
+```python
+start_server(8000)
+```
