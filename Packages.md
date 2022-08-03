@@ -29,7 +29,7 @@ Add variables in Oxygen.
 
 Methods:
 
-### `createvar`
+## `createvar`
 
 Adds a variable to the database.
 
@@ -37,7 +37,7 @@ Adds a variable to the database.
 createvar("var","value")
 ```
 
-### `printvar`
+## `printvar`
 
 Prints a variable's value
 
@@ -45,7 +45,7 @@ Prints a variable's value
 printvar("var")
 ```
 
-### `changevar`
+## `changevar`
 
 Changes a variable's value
 
