@@ -52,3 +52,19 @@ Changes a variable's value
 ```python
 changevar("var","value")
 ```
+
+# `gui`
+
+Starts a GUI based on Tcl/Tk. Supports most features in [`tkinter`](https://docs.python.org/3/library/tkinter.html)
+
+Example:
+
+```
+import "gui"
+
+gui(label='text="hello"',geometry='300x300',title="TestApp")
+```
+
+Results in:
+
+![Screenshot 2022-08-03 2 48 25 PM](https://user-images.githubusercontent.com/68869672/182686217-867a5308-fe4a-424b-9663-fdf6be97002b.png)
