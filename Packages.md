@@ -97,3 +97,41 @@ A method to add a file to the server by showing a popup. Requires a port number.
 ```python
 start_server(8000)
 ```
+
+# `time`
+
+A few functions for dealing with time.
+
+## `epoch_time`
+
+Prints the Epoch Unix time.
+
+Example:
+
+```python
+epoch_time()
+```
+
+The result:
+
+```
+1659649631.2562134
+```
+
+## `current_date`
+
+Get the current date based on your local time. 
+
+Example:
+
+```python
+current_date()
+```
+
+## `sleep`
+
+Pauses the program for the specified amount of time in seconds.
+
+```python
+sleep(1)
+``` 
