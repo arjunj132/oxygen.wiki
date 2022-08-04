@@ -4,7 +4,7 @@ This is the defualt commands for Oxygen:
 
 ### Operations
 
-Tho perform operations, you can add strings (only add) by just typing them raw:
+To perform operations, you can add strings (only add) by just typing them raw:
 
 ```python
 "1" + "2"
