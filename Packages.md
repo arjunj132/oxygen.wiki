@@ -137,3 +137,47 @@ Pauses the program for the specified amount of time in seconds.
 ```python
 sleep(1)
 ``` 
+
+
+# `pip`
+
+The `pip` library is very useful for installing packages for use in the `python` library. It uses the built-in pip install to install packages.
+
+To install, let's import pip and install "requests".
+
+```python
+import "pip"
+installpip("requests")
+```
+
+We should get something like this:
+
+```
+Please use the `python` module to open and run the package
+```
+
+Now, for production uses we don't want the message so we can turn it off by using this code instead:
+
+```python
+import "pip"
+installpipsilent("requests")
+```
+
+Now let's use the package. We can use the `python` module to use it.
+
+```python
+import "pip"
+import "python"
+installpipsilent("requests")
+python("""import\u0020requests""")
+python("""r\u0020=\u0020requests.get('https://httpbin.org/basic-auth/user/pass',\u0020auth=('user',\u0020'pass'))""")
+python("""print(r.status_code)""")
+```
+
+Here it is hard to understand but technically in all of the python code I replaced space with `\u0020`.
+
+We should get the `status_code`:
+
+```
+200
+```
