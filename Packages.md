@@ -23,9 +23,11 @@ import "python"
 python("""code goes here""")
 ```
 
+Note that if your code has spaces, you will receive an error. To fix that, you should use use a text editor and use <kbd>Ctrl/Cmd</kbd> + <kbd>H</kbd> and replace spaces with `\u0020`
+
 # `var`
 
-Add variables in Oxygen.
+Add variables in Oxygen. (no spaces)
 
 Methods:
 
