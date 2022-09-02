@@ -1,4 +1,4 @@
-This is the defualt commands for Oxygen:
+These is the default commands for Oxygen:
 
 ---
 
@@ -26,7 +26,7 @@ Same with numbers, except you can perform more adding, subtracting, dividing, mu
 10 % 3
 ```
 
-It outputs them as `float`s:
+It outputs them as `floats:
 ```
 3.0
 1.0
@@ -51,7 +51,7 @@ It outputs them as `float`s:
 
 ### Printing
 
-Printing is a very basic and important task. To print a `string`, you type:
+Printing is a very basic and essential task. To print a `string`, you type:
 
 ```python
 print "string"
@@ -94,13 +94,13 @@ nothing
 
 ### Functions
 
-Functions pieces of code that are under a certain name. You can call the name and the code runs. Functions are use for making things more simple. You run a function like this:
+Functions pieces of code that are under a certain name. You can call the name and the code runs. Functions are used for making things more simple. You run a function like this:
 
 ```javascript
 function name: print "code":
 ```
 
-This defines a function under the name of `name`, the run the code `print "code"`, and we signal that we are done by typing `:`
+This defines a function under the name of `name`, that runs the code `print "code"`, and we signal that we are done by typing `:`
 
 Now, we can run the function `name` by running:
 
@@ -120,7 +120,7 @@ The output should be `code`. Note that this won't work with the CLI.
 
 ### Using Imports
 
-Imports are what gives Oxygen extra features. They are packages the work as a extra part of Oxygen. They are created using Python. To import a package, we use the `OPL`, or the `Oxygen Package Library`.
+Imports are what give Oxygen extra features. They are packages the work as an extra part of Oxygen. They are created using Python. To import a package, we use the `OPL`, or the `Oxygen Package Library`.
 
 To import a package, we use the `import` command:
 
@@ -128,7 +128,7 @@ To import a package, we use the `import` command:
 import "oplinfo"
 ```
 
-In this case, we are importing the package `oplinfo`. You can find documentation about the auto-installed packages in the `wiki` section of our GitHub.
+In this case, we are importing the package `oplinfo`. You can find documentation about the auto-installed packages in our GitHub's `wiki` section.
 
 After that, we can run the module's commands by typing a keyword followed by `()`:
 
@@ -142,9 +142,9 @@ Sometimes, a module requires some arguments. You add them inside the parentheses
 command("hello","args",1,123456789, ...)
 ```
 
-A argument can be a `string` or `num`.
+An argument can be a `string` or `num`.
 
-Imports can add more functionality to the Oxygen's defualt commands.
+Imports can add more functionality to Oxygen's default commands.
 
 
 ---
@@ -178,9 +178,29 @@ In `commands.json`, add the definitions followed by `()` in a list.
 ]
 ```
 
-Now you package is finished and you can call it:
+Now your package is finished and you can call it:
 
 ```python
 import "packagename"
 hello("you are cool!")
 ```
+
+### Spaces in packages
+
+A space (` `), by Unicode `\u0020` is a code. In packages, the character is not recognized. For example, this code will error:
+
+```python
+import "python"
+
+python("""print("hello world")""")
+```
+
+But this code will succeed due to the `\u0020` being a code for ` `&nbsp;(space):
+
+```python
+import "python"
+
+python("""print("hello\u0020world")""")
+```
+
+Note that one way to fix this is type the code in a text editor and replace all (<kbd>Ctrl</kbd> + <kbd>H</kbd>) ` `&nbsp;(space) with `\u0020`
