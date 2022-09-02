@@ -16,23 +16,15 @@ This outputs (`string`):
 12
 ```
 
-Same with numbers, except you can perform more adding, subtracting, dividing, multiplication, and modulos:
+Same with numbers:
 
 ```python
 1 + 2
-2 - 1
-2 * 3
-4 / 2
-10 % 3
 ```
 
-It outputs them as `floats:
+It outputs them as `floats`:
 ```
 3.0
-1.0
-6.0
-2.0
-1.0
 ```
 
 **Format**
