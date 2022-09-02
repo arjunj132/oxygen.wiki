@@ -1,4 +1,4 @@
-These is the default commands for Oxygen:
+These are the default commands for Oxygen:
 
 ---
 
@@ -87,6 +87,12 @@ To do nothing, just type:
 ```
 nothing
 ```
+
+---
+
+### Single Line Comments
+
+A string (`"<text>"`) without any other purpose is ignored in Oxygen, so you can use a string as a single-line comment. Note it won't work when there are link breaks inside the comments.
 
 ---
 
@@ -185,9 +191,11 @@ import "packagename"
 hello("you are cool!")
 ```
 
+---
+
 ### Spaces in packages
 
-A space (` `), by Unicode `\u0020` is a code. In packages, the character is not recognized. For example, this code will error:
+A space (` `), by Unicode `\u0020` is a short distance to separate 2 things, like commands. In packages, the character is not recognized. For example, this code will error:
 
 ```python
 import "python"
