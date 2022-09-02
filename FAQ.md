@@ -1,6 +1,6 @@
 ### How should I install Oxygen?
 
-We reccomend Nitrogen. Just run [this](https://raw.githubusercontent.com/arjunj132/oxygen/main/nitrogen.py) and follow the steps.
+We recommend Nitrogen for beginners. Just run [this](https://raw.githubusercontent.com/arjunj132/oxygen/main/nitrogen.py) and follow the steps.
 
 ### What are the advantages of Oxygen?
 
