@@ -1,3 +1,5 @@
+Note for more complete commands, use the `main` module.
+
 These are the default commands for Oxygen:
 
 ---
@@ -16,8 +18,7 @@ This outputs (`string`):
 12
 ```
 
-Same with numbers:
-
+For numbers use the `main` module:
 ```python
 1 + 2
 ```
